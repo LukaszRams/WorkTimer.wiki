@@ -1,5 +1,5 @@
 # WorkTimer - instructions for creating a plug-in
-### In this manual you will find:
+## In this manual you will find:
 
 1. General information about plug-ins
 2. Information on how to add a plug-in
